@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { font-family: 'DM Sans', sans-serif; color: #172033; font-synthesis: none; text-rendering: optimizeLegibility; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button, input, textarea, select { font: inherit; }
+.field { display:block; width:100%; border:1px solid #E2E7F0; border-radius:12px; background:#fff; padding:12px 14px; color:#172033; outline:none; transition:border-color .18s, box-shadow .18s; font-size:14px; }
+.field:focus { border-color:#8177F0; box-shadow:0 0 0 3px rgba(98,87,232,.12); }
+.field::placeholder { color:#A1AABD; }
